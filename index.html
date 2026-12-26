@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GodY · 光影手记</title>
-<meta name="description" content="一个建筑生的图形学转场。在这里记录 3DGS、实时渲染，以及那些还没有想明白的事。">
+<meta name="description" content="聚焦 3DGS 实时渲染与资源受限环境下的性能优化，记录技术笔记、实验与工程实践。">
 <meta name="author" content="GodY-G">
 <meta name="theme-color" content="#0a0e15">
 <meta name="color-scheme" content="light">
@@ -14,13 +14,13 @@
 <!-- Open Graph -->
 <meta property="og:site_name" content="GodY">
 <meta property="og:title" content="GodY · 光影手记">
-<meta property="og:description" content="一个建筑生的图形学转场。在这里记录 3DGS、实时渲染，以及那些还没有想明白的事。">
+<meta property="og:description" content="聚焦 3DGS 实时渲染与资源受限环境下的性能优化，记录技术笔记、实验与工程实践。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://GodY-G.github.io/">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GodY · 光影手记">
-<meta name="twitter:description" content="一个建筑生的图形学转场。在这里记录 3DGS、实时渲染，以及那些还没有想明白的事。">
+<meta name="twitter:description" content="聚焦 3DGS 实时渲染与资源受限环境下的性能优化，记录技术笔记、实验与工程实践。">
 <meta property="og:image" content="https://GodY-G.github.io/img/head.jpg">
 <!-- Icons -->
 <link rel="icon" type="image/png" href="/img/favicon.png">
@@ -167,7 +167,7 @@
         <em>让光有了形状。</em>
       </p>
 
-      <p class="hero__desc hero-anim" style="--d:.58s">一个建筑生的图形学转场。在这里记录 3DGS、实时渲染，以及那些还没有想明白的事。</p>
+      <p class="hero__desc hero-anim" style="--d:.58s">聚焦 3DGS 实时渲染与资源受限环境下的性能优化，记录技术笔记、实验与工程实践。</p>
 
       <div class="hero__actions hero-anim" style="--d:.72s">
         <a class="btn btn--primary" href="#journal">
@@ -179,7 +179,7 @@
     </div>
   </div>
 
-  <p class="hero__coordinates" aria-hidden="true">HANGZHOU · 30.27°N · 120.15°E</p>
+  <p class="hero__coordinates" aria-hidden="true">TIANJIN · 39.08°N · 117.20°E</p>
 
   <div class="hero__meta hero-anim" style="--d:1.05s" aria-hidden="true">
     
@@ -210,17 +210,15 @@
           <span class="home-intro__accent">到高斯点云<em>。</em></span>
         </h2>
         <div class="home-intro__body">
-          <p class="reveal">你好，我是 Timmo（GodY-G）。建筑学出身，正在走向计算机图形学。这里是一本公开的成长手记：写下知识，也留下沿途的犹豫与确定。</p>
-          <p class="reveal">如果这些关于 3DGS、实时渲染与自我重塑的记录，恰好也对你有用，那就很好。</p>
+          <p class="reveal">我是 Timmo（GodY-G），建筑学背景，研究方向为计算机图形学与实时渲染。这里记录技术笔记、实验过程与项目实践。</p>
+          <p class="reveal">主要关注 3DGS、GPU 资源调度与性能优化。</p>
           <div class="home-intro__now reveal">
-            <span class="eyebrow eyebrow--ink eyebrow--small">正在学习</span>
-            <div class="now-list">
-              <span>3DGS</span><span>Real-time Rendering</span><span>C++ / Python</span>
-            </div>
+            <span class="eyebrow eyebrow--ink eyebrow--small">目前正在做的</span>
+            <p class="now-research">单 GPU 资源受限环境下 3DGS 实时渲染与小型 LLM 推理的性能干扰及调度行为分析</p>
           </div>
           <div class="home-intro__signature reveal">
             <img src="/img/head.jpg" alt="" width="48" height="48" loading="lazy">
-            <div><strong>GodY-G</strong><span>Hangzhou · 30.27°N</span></div>
+            <div><strong>GodY-G</strong><span>Tianjin · 39.08°N</span></div>
           </div>
         </div>
       </div>
@@ -435,10 +433,10 @@
             <article class="journal-item__body">
               <div class="journal-item__meta">
                 <a class="category-chip category-chip--small" href="/categories/%E7%BC%96%E7%A8%8B%E4%B8%8E%E5%B7%A5%E5%85%B7/">编程与工具</a>
-                <span>约 13 分钟阅读</span>
+                <span>约 9 分钟阅读</span>
               </div>
-              <h3 class="journal-item__title"><a href="/2026/06/16/01_04_%E5%87%BD%E6%95%B0/">[Python]函数</a></h3>
-              <p class="journal-item__excerpt">函数 1. 函数定义与调用 2. 参数类型 3. 可变参数 *args 和 **kwargs 4. 返回值 5. Lambda 匿名函数 6. 作用域 LEGB 规则 查找变量时按顺序查找： L ocal → E nclos…</p>
+              <h3 class="journal-item__title"><a href="/2026/06/16/01_01_%E5%8F%98%E9%87%8F%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B/">[Python]变量与数据类型</a></h3>
+              <p class="journal-item__excerpt">变量与数据类型 1. 变量命名规则 只能包含字母、数字、下划线，且不能以数字开头 区分大小写（ name 和 Name 是两个变量） 不能使用 Python 关键字（如 if 、 for 、 class ） 推荐使用 sna…</p>
               <span class="journal-item__more" aria-hidden="true">阅读手记 <i>&#8594;</i></span>
             </article>
           </li>
