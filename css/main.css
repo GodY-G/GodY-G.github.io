@@ -881,6 +881,9 @@ html.has-js body.is-loaded .hero-anim { animation: heroRise 0.95s var(--ease-out
   background: radial-gradient(ellipse 60% 50% at 100% 0%, rgba(var(--tone-bright-rgb), 0.075), transparent 70%);
 }
 .featured-card__meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 25px; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.5; letter-spacing: 0.05em; color: rgba(225, 234, 247, 0.47); }
+.featured-card__date { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.featured-card__date-label { color: rgba(225, 234, 247, 0.58); }
+.featured-card__date time { color: rgba(235, 242, 252, 0.84); }
 .featured-card__meta .category-chip { background: rgba(var(--tone-bright-rgb), 0.13); border-color: rgba(var(--tone-bright-rgb), 0.27); color: #f5f2ea; }
 .featured-card__meta .category-chip::before { background: var(--tone-bright); box-shadow: 0 0 9px rgba(var(--tone-bright-rgb), 0.65); }
 .featured-card__title { margin: 0 0 20px; font-family: var(--font-display); font-size: clamp(2.05rem, 3.35vw, 3.45rem); font-weight: 600; line-height: 1.28; letter-spacing: -0.015em; color: #f5f1e8; text-wrap: balance; }
@@ -1139,6 +1142,9 @@ a.pagination__num:hover { color: var(--text); background: rgba(22, 32, 27, 0.07)
 .post-hero__crumbs i { font-style: normal; opacity: 0.34; }
 .post-hero__crumbs > span { color: rgba(226, 235, 248, 0.68); }
 .post-hero__meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 25px; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.6; letter-spacing: 0.06em; color: rgba(225, 235, 248, 0.51); }
+.post-hero__date { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+.post-hero__date-label { color: rgba(225, 235, 248, 0.58); }
+.post-hero__date time { color: rgba(238, 244, 253, 0.84); }
 .post-hero__title { max-width: 1080px; margin: 0 0 29px; font-family: var(--font-display); font-size: clamp(2.35rem, 4.85vw, 4.85rem); font-weight: 600; line-height: 1.24; letter-spacing: -0.016em; color: #f6f1e6; overflow-wrap: anywhere; text-wrap: balance; text-shadow: 0 6px 40px rgba(0, 0, 0, 0.24); }
 .post-hero__foot { display: flex; align-items: center; flex-wrap: wrap; gap: 11px 27px; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.6; letter-spacing: 0.035em; color: rgba(225, 235, 248, 0.5); }
 .post-hero__author { display: inline-flex; align-items: center; gap: 10px; color: rgba(234, 241, 252, 0.74); }
