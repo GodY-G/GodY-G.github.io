@@ -1,320 +1,189 @@
+
 <!DOCTYPE html>
-<html lang=zh>
-<head>
-    <!-- so meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-    <meta name="description" content="3DGS 基础阶段 · 详细学习计划  制订日期：2026-05-29 | 计划周期：5月30日 ~ 7月20日（约 52 天 &#x2F; 26 次学习） 节奏：两天一次 | 每次 2~3 小时   全景地图 12345678910111213141516171819202122232425┌─────────────────────────────────────────────────────────">
-<meta property="og:type" content="article">
-<meta property="og:title" content="[3DGS]3DGS_学习计划">
-<meta property="og:url" content="https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/index.html">
+<html lang="zh-CN">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>[3DGS]3DGS_学习计划 · GodY</title>
+<meta name="description" content="3DGS 基础阶段 · 详细学习计划 制订日期：2026-05-29 | 计划周期：5月30日 ~ 7月20日（约 52 天 / 26 次学习） 节奏：两天一次 | 每次 2~3 小时 全景地图 阶段零：numpy速成+线性代数复习（5月30日 ~ 6月5日，4次） 目标：捡回第1-2周的遗忘内容，">
+<meta name="author" content="GodY-G">
+<meta name="theme-color" content="#0a0e15">
+<meta name="color-scheme" content="light">
+<meta name="generator" content="Hexo ">
+<link rel="canonical" href="https://GodY-G.github.io/2026/06/03/3DGS-学习计划/">
+<!-- Open Graph -->
 <meta property="og:site_name" content="GodY">
-<meta property="og:description" content="3DGS 基础阶段 · 详细学习计划  制订日期：2026-05-29 | 计划周期：5月30日 ~ 7月20日（约 52 天 &#x2F; 26 次学习） 节奏：两天一次 | 每次 2~3 小时   全景地图 12345678910111213141516171819202122232425┌─────────────────────────────────────────────────────────">
-<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="[3DGS]3DGS_学习计划 · GodY">
+<meta property="og:description" content="3DGS 基础阶段 · 详细学习计划 制订日期：2026-05-29 | 计划周期：5月30日 ~ 7月20日（约 52 天 / 26 次学习） 节奏：两天一次 | 每次 2~3 小时 全景地图 阶段零：numpy速成+线性代数复习（5月30日 ~ 6月5日，4次） 目标：捡回第1-2周的遗忘内容，">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://GodY-G.github.io/2026/06/03/3DGS-学习计划/">
 <meta property="article:published_time" content="2026-06-03T03:26:13.000Z">
-<meta property="article:modified_time" content="2026-06-27T09:28:15.944Z">
-<meta property="article:author" content="GodY-G">
-<meta property="article:tag" content="3DGS">
-<meta name="twitter:card" content="summary">
-    
-    
-      
-        
-          <link rel="shortcut icon" href="/img/favicon.png">
-        
-      
-      
-        
-          <link rel="icon" type="image/png" href="/img/favicon.png" sizes="192x192">
-        
-      
-      
-        
-          <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon.png">
-        
-      
-    
-    <!-- title -->
-    <title>[3DGS]3DGS_学习计划</title>
-    <!-- async scripts -->
-    <!-- Google Analytics -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="[3DGS]3DGS_学习计划 · GodY">
+<meta name="twitter:description" content="3DGS 基础阶段 · 详细学习计划 制订日期：2026-05-29 | 计划周期：5月30日 ~ 7月20日（约 52 天 / 26 次学习） 节奏：两天一次 | 每次 2~3 小时 全景地图 阶段零：numpy速成+线性代数复习（5月30日 ~ 6月5日，4次） 目标：捡回第1-2周的遗忘内容，">
+<meta property="og:image" content="https://GodY-G.github.io/img/head.jpg">
+<!-- Icons -->
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/favicon.png">
+<!-- Fonts are self-hosted so the reading experience does not depend on a third-party font CDN. -->
+<link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/lumen-serif-cn.woff2" as="font" type="font/woff2" crossorigin>
 
+<!-- Theme -->
+<script>document.documentElement.classList.add('has-js');</script>
+<link rel="stylesheet" href="/css/main.css">
 
-    <!-- Umami Analytics -->
-
-
-    <!-- fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- styles -->
-    
-<link rel="stylesheet" href="/css/style.css">
-
-    <style>
-    /* === Premium Overrides === */
-    body { font-family: "Inter", -apple-system, "Microsoft YaHei", sans-serif; background: #FAFAFA; }
-    .content { padding-top: 0; }
-    #header { padding: 56px 0 32px; border: none; }
-    #title h1 { font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
-    #nav a { font-size: 13px; color: #888; letter-spacing: .01em; padding: 0 10px; }
-    #nav a:hover { color: #1A1A1A; }
-    .home-arrow { font-size: 14px; margin-right: 6px; opacity: .25; font-weight: 400; }
-
-    /* Home post list */
-    #writing .h1 { font-size: 11px; font-weight: 600; color: #B0B0B0; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 28px; display: block; }
-    .post-item { margin-bottom: 28px; display: flex; align-items: baseline; gap: 16px; }
-    .post-item .meta { flex: 0 0 110px; text-align: right; font-size: 12px; color: #C0C0C0; letter-spacing: .02em; }
-    .post-item .article-title { font-size: 15px; font-weight: 500; line-height: 1.45; }
-    .post-item .article-title a { color: #2A2A2A; text-decoration: none; transition: opacity .2s; }
-    .post-item .article-title a:hover { opacity: .4; }
-    .post-item .article-category { font-size: 11px; color: #CCC; letter-spacing: .03em; margin-top: 3px; display: block; }
-    .post-item .article-category a { color: #CCC; text-decoration: none; }
-    .post-item .article-category a:hover { color: #888; }
-
-    /* Pagination */
-    .pagination { margin-top: 40px; padding-top: 16px; border-top: 1px solid #E8E8E8; font-size: 13px; }
-    .pagination a { color: #888; }
-
-    /* Search */
-    #header-search { text-align: right; margin-top: 4px; }
-    #header-search-input { border: none; border-bottom: 1px solid #D0D0D0; background: transparent; font-size: 12px; padding: 4px 0; width: 150px; outline: none; color: #555; font-family: inherit; }
-    #header-search-input:focus { border-bottom-color: #1A1A1A; }
-    @media (max-width: 600px) { #header-search { display: none; } }
-
-    /* Tags */
-    #tags-page {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-      gap: 12px;
-      margin-top: 16px;
-    }
-    .tag-item {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 12px 18px;
-      border: 1px solid #E8E8E8; border-radius: 4px;
-      text-decoration: none; color: #444;
-      font-size: 13px; letter-spacing: .02em;
-      transition: all .2s; background: #FFF;
-    }
-    .tag-item:hover { border-color: #BBB; color: #1A1A1A; box-shadow: 0 1px 4px rgba(0,0,0,.04); }
-    .tag-name { font-weight: 500; }
-    .tag-count { color: #C0C0C0; font-size: 12px; font-weight: 400; }
-    .tag-item:hover .tag-count { color: #999; }
-    .tags-link { margin-top: 32px; font-size: 13px; }
-    .tags-link a { color: #BBB; text-decoration: none; transition: color .2s; }
-    .tags-link a:hover { color: #666; }
-
-    /* === Bento Grid === */
-    .bento {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 8px;
-    }
-    .bento-card {
-      background: #FFF; border: 1px solid #EEE; border-radius: 12px;
-      padding: 20px; transition: transform .35s cubic-bezier(.25,.8,.25,1.2), box-shadow .35s ease, border-color .35s ease;
-      animation: bentoIn .6s ease both;
-    }
-    .bento-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,.05); }
-    .bento-card:nth-child(1) { animation-delay: 0s; }
-    .bento-card:nth-child(2) { animation-delay: .08s; }
-    .bento-card:nth-child(3) { animation-delay: .16s; }
-    .bento-card:nth-child(4) { animation-delay: .24s; }
-    @keyframes bentoIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-
-    /* Stats - full width row */
-    .bento-stats { grid-column: 1 / -1; display: flex; gap: 32px; justify-content: center; padding: 24px 20px; }
-    .bento-stat { text-align: center; }
-    .bento-num { display: block; font-size: 36px; font-weight: 700; color: #1A1A1A; letter-spacing: -.03em; transition: transform .3s; }
-    .bento-card:hover .bento-num { transform: scale(1.05); }
-    .bento-label { display: block; font-size: 11px; color: #C0C0C0; letter-spacing: .06em; margin-top: 2px; text-transform: uppercase; }
-
-    /* GitHub - full width */
-    .bento-gh { grid-column: 1 / -1; padding: 0; overflow: hidden; border-radius: 12px; }
-    .bento-gh-img { width: 100%; display: block; }
-
-    /* Recent & Categories - side by side */
-    .bento-recent, .bento-cats { min-height: 200px; }
-    .bento-h3 { font-size: 11px; font-weight: 600; color: #C0C0C0; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 14px 0; }
-    .bento-list { display: flex; flex-direction: column; }
-    .bento-row { display: flex; gap: 12px; padding: 8px 0; text-decoration: none; border-bottom: 1px solid #F8F8F8; transition: all .25s; }
-    .bento-row:last-child { border-bottom: none; }
-    .bento-row:hover { padding-left: 6px; }
-    .bento-date { flex: 0 0 50px; font-size: 12px; color: #D0D0D0; letter-spacing: .02em; padding-top: 1px; }
-    .bento-title { flex: 1; font-size: 13px; color: #555; font-weight: 500; transition: color .25s; }
-
-    /* Category pills */
-    .bento-pills { display: flex; flex-wrap: wrap; gap: 8px; }
-    .bento-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #FAFAFA; border: 1px solid #EEE; border-radius: 20px; text-decoration: none; font-size: 12px; color: #555; transition: all .25s; }
-    .bento-pill:hover { border-color: #BBB; background: #FFF; transform: translateY(-1px); box-shadow: 0 2px 8px rgba(0,0,0,.04); }
-    .bento-pill small { font-size: 10px; color: #CCC; }
-    .bento-pill-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
-
-    @media (max-width: 600px) { .bento { grid-template-columns: 1fr; }
-      .bento-stats { gap: 16px; } .bento-num { font-size: 26px; } }
-
-    /* === Mermaid fallback === */
-    .mermaid { background: #FAFAFA; border: 1px solid #EEE; border-radius: 4px; padding: 20px; overflow-x: auto; min-height: 40px; }
-    .mermaid svg { max-width: 100%; }
-
-    /* Typora highlight */
-    mark { background: #FFF3A3; color: #333; padding: 1px 3px; border-radius: 2px; }
-
-    /* Post detail */
-    .post-back { margin-bottom: 16px; }
-    .post-back a {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 32px; height: 32px; border-radius: 50%;
-      border: 1px solid #DDD; color: #BBB;
-      text-decoration: none; font-size: 16px;
-      transition: all .2s;
-    }
-    .post-back a:hover { border-color: #888; color: #555; }
-
-    article.post header .posttitle {
-      font-size: 26px; font-weight: 700; letter-spacing: -.03em;
-    }
-    article.post header .posttitle::after {
-      content: ""; display: block;
-      width: 50%; height: 2px;
-      margin: 32px auto 32px;
-      background: #D0D0D0;
-      border-radius: 1px;
-    }
-
-    article.post .e-content { font-size: 15px; line-height: 1.85; color: #333; }
-    article.post .e-content h2 { font-size: 18px; font-weight: 600; margin-top: 36px; }
-    article.post .e-content h3 { font-size: 15px; font-weight: 600; }
-
-    /* Post footer */
-    .post-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ECECEC; }
-    .post-footer .post-meta-bottom { font-size: 13px; color: #B0B0B0; letter-spacing: .02em; }
-    .post-footer .post-meta-bottom a { color: #B0B0B0; text-decoration: none; }
-    .post-footer .post-meta-bottom a:hover { color: #777; }
-    .post-tags-bottom { margin-top: 8px; font-size: 12px; color: #CCC; letter-spacing: .03em; }
-    .post-tags-bottom a { color: #CCC; text-decoration: none; margin-right: 8px; }
-    .post-tags-bottom a:hover { color: #999; }
-
-    /* Footer */
-    .footer { border-top: 1px solid #E8E8E8; padding: 24px 0; color: #B0B0B0; font-size: 12px; margin-top: 48px; }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar { width: 4px; }
-    ::-webkit-scrollbar-thumb { background: #D0D0D0; border-radius: 2px; }
-    </style>
-    <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var script = document.createElement('script');
-      script.src = 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js';
-      script.onerror = function() {
-        // fallback CDN
-        var s2 = document.createElement('script');
-        s2.src = 'https://unpkg.com/mermaid@10/dist/mermaid.min.js';
-        s2.onload = function() { mermaid.initialize({ startOnLoad: true, theme: 'default' }); };
-        document.head.appendChild(s2);
-      };
-      script.onload = function() {
-        mermaid.initialize({ startOnLoad: true, theme: 'default' });
-      };
-      document.head.appendChild(script);
-    });
-    </script>
-    <!-- persian styles -->
-    
-    <!-- rss -->
-    
-    
-	<!-- mathjax -->
-	
-<meta name="generator" content="Hexo 8.1.2"></head>
-
-<body class="max-width mx-auto px3 ltr">
-    
-      <div id="header-post">
-  <a id="menu-icon" href="#" aria-label="目录"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#" aria-label="目录"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" aria-label="顶部" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/categories/">Categories</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Archives</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     --><!--
-       --><li><a href="/graph/">Graph</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     -->
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" aria-label="上一篇" href="/2026/06/03/%E5%8D%9A%E5%AE%A2%E7%BB%B4%E6%8A%A4%E6%8C%87%E5%8D%97/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
-        
-        
-        <li><a class="icon" aria-label="返回顶部" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
-        <li><a class="icon" aria-label="分享文章" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">上一篇</span>
-      <span id="i-next" class="info" style="display:none;">下一篇</span>
-      <span id="i-top" class="info" style="display:none;">返回顶部</span>
-      <span id="i-share" class="info" style="display:none;">分享文章</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&text=[3DGS]3DGS_学习计划"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&is_video=false&description=[3DGS]3DGS_学习计划"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=[3DGS]3DGS_学习计划&body=Check out this article: https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&name=[3DGS]3DGS_学习计划&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&t=[3DGS]3DGS_学习计划"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
-</ul>
-
+<body id="top" class="page-inner page-post" data-root="/" data-search-path="/search.xml" data-mermaid-cdn="/lib/mermaid.min.js">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="page-veil" aria-hidden="true">
+    <div class="page-veil__inner">
+      <span class="page-veil__word">GodY</span>
+      <span class="page-veil__sub">LIGHT / NOTES</span>
+      <span class="page-veil__line"></span>
     </div>
-    
-    
-      <div id="toc">
-        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">3DGS 基础阶段 · 详细学习计划</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%A8%E6%99%AF%E5%9C%B0%E5%9B%BE"><span class="toc-number">1.1.</span> <span class="toc-text">全景地图</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E9%9B%B6%EF%BC%9Anumpy%E9%80%9F%E6%88%90-%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%8D%E4%B9%A0%EF%BC%885%E6%9C%8830%E6%97%A5-6%E6%9C%885%E6%97%A5%EF%BC%8C4%E6%AC%A1%EF%BC%89"><span class="toc-number">1.2.</span> <span class="toc-text">阶段零：numpy速成+线性代数复习（5月30日 ~ 6月5日，4次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC1%E6%AC%A1-%E2%80%94-5-30%EF%BC%88%E4%BA%94%EF%BC%89numpy%E5%9F%BA%E7%A1%80-%E5%90%91%E9%87%8F%E7%9F%A9%E9%98%B5%E5%9B%9E%E9%A1%BE"><span class="toc-number">1.2.1.</span> <span class="toc-text">第1次 — 5&#x2F;30（五）numpy基础 + 向量矩阵回顾</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC2%E6%AC%A1-%E2%80%94-6-1%EF%BC%88%E4%B8%80%EF%BC%89%E5%9D%90%E6%A0%87%E5%8F%98%E6%8D%A2-%E7%89%B9%E5%BE%81%E5%80%BC"><span class="toc-number">1.2.2.</span> <span class="toc-text">第2次 — 6&#x2F;1（一）坐标变换 + 特征值</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC3%E6%AC%A1-%E2%80%94-6-3%EF%BC%88%E4%B8%89%EF%BC%89%E5%8D%8F%E6%96%B9%E5%B7%AE%E7%9F%A9%E9%98%B5-%E5%9B%9B%E5%85%83%E6%95%B0"><span class="toc-number">1.2.3.</span> <span class="toc-text">第3次 — 6&#x2F;3（三）协方差矩阵 + 四元数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC4%E6%AC%A1-%E2%80%94-6-5%EF%BC%88%E4%BA%94%EF%BC%89%E7%AC%AC1-2%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.2.4.</span> <span class="toc-text">第4次 — 6&#x2F;5（五）第1-2周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E4%B8%80%EF%BC%9A%E5%BE%AE%E7%A7%AF%E5%88%86%E4%B8%8E%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%EF%BC%886%E6%9C%887%E6%97%A5-6%E6%9C%8819%E6%97%A5%EF%BC%8C6%E6%AC%A1%EF%BC%89"><span class="toc-number">1.3.</span> <span class="toc-text">阶段一：微积分与优化理论（6月7日 ~ 6月19日，6次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC5%E6%AC%A1-%E2%80%94-6-7%EF%BC%88%E6%97%A5%EF%BC%89%E5%81%8F%E5%AF%BC%E6%95%B0%E4%B8%8E%E6%A2%AF%E5%BA%A6"><span class="toc-number">1.3.1.</span> <span class="toc-text">第5次 — 6&#x2F;7（日）偏导数与梯度</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC6%E6%AC%A1-%E2%80%94-6-9%EF%BC%88%E4%BA%8C%EF%BC%89%E9%93%BE%E5%BC%8F%E6%B3%95%E5%88%99%E4%B8%8E%E8%AE%A1%E7%AE%97%E5%9B%BE"><span class="toc-number">1.3.2.</span> <span class="toc-text">第6次 — 6&#x2F;9（二）链式法则与计算图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC7%E6%AC%A1-%E2%80%94-6-11%EF%BC%88%E5%9B%9B%EF%BC%89%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%E5%AE%8C%E6%95%B4%E6%8E%A8%E5%AF%BC"><span class="toc-number">1.3.3.</span> <span class="toc-text">第7次 — 6&#x2F;11（四）梯度下降完整推导</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC8%E6%AC%A1-%E2%80%94-6-13%EF%BC%88%E5%85%AD%EF%BC%89Adam%E4%BC%98%E5%8C%96%E5%99%A8%E5%AE%8C%E6%95%B4%E6%8E%A8%E5%AF%BC"><span class="toc-number">1.3.4.</span> <span class="toc-text">第8次 — 6&#x2F;13（六）Adam优化器完整推导</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC9%E6%AC%A1-%E2%80%94-6-15%EF%BC%88%E4%B8%80%EF%BC%89%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0%E6%B7%B1%E5%85%A5"><span class="toc-number">1.3.5.</span> <span class="toc-text">第9次 — 6&#x2F;15（一）损失函数深入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC10%E6%AC%A1-%E2%80%94-6-17%EF%BC%88%E4%B8%89%EF%BC%89%E7%AC%AC3-4%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.3.6.</span> <span class="toc-text">第10次 — 6&#x2F;17（三）第3-4周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E4%BA%8C%EF%BC%9A%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E4%B8%8E%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83%EF%BC%886%E6%9C%8819%E6%97%A5-7%E6%9C%881%E6%97%A5%EF%BC%8C6%E6%AC%A1%EF%BC%89"><span class="toc-number">1.4.</span> <span class="toc-text">阶段二：概率统计与高斯分布（6月19日 ~ 7月1日，6次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC11%E6%AC%A1-%E2%80%94-6-19%EF%BC%88%E4%BA%94%EF%BC%89%E6%A6%82%E7%8E%87%E5%9F%BA%E7%A1%80"><span class="toc-number">1.4.1.</span> <span class="toc-text">第11次 — 6&#x2F;19（五）概率基础</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC12%E6%AC%A1-%E2%80%94-6-21%EF%BC%88%E6%97%A5%EF%BC%89%E4%B8%80%E7%BB%B4%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83"><span class="toc-number">1.4.2.</span> <span class="toc-text">第12次 — 6&#x2F;21（日）一维高斯分布</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC13%E6%AC%A1-%E2%80%94-6-23%EF%BC%88%E4%BA%8C%EF%BC%89%E5%A4%9A%E7%BB%B4%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83"><span class="toc-number">1.4.3.</span> <span class="toc-text">第13次 — 6&#x2F;23（二）多维高斯分布</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC14%E6%AC%A1-%E2%80%94-6-25%EF%BC%88%E5%9B%9B%EF%BC%893D%E9%AB%98%E6%96%AF%E6%8A%95%E5%BD%B1%E5%88%B02D"><span class="toc-number">1.4.4.</span> <span class="toc-text">第14次 — 6&#x2F;25（四）3D高斯投影到2D</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC15%E6%AC%A1-%E2%80%94-6-27%EF%BC%88%E5%85%AD%EF%BC%89%E7%90%83%E8%B0%90%E5%87%BD%E6%95%B0-MLE"><span class="toc-number">1.4.5.</span> <span class="toc-text">第15次 — 6&#x2F;27（六）球谐函数 + MLE</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC16%E6%AC%A1-%E2%80%94-6-29%EF%BC%88%E4%B8%80%EF%BC%89%E7%AC%AC5-6%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.4.6.</span> <span class="toc-text">第16次 — 6&#x2F;29（一）第5-6周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E4%B8%89%EF%BC%9A%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E5%9F%BA%E7%A1%80%EF%BC%887%E6%9C%881%E6%97%A5-7%E6%9C%8813%E6%97%A5%EF%BC%8C6%E6%AC%A1%EF%BC%89"><span class="toc-number">1.5.</span> <span class="toc-text">阶段三：计算机图形学基础（7月1日 ~ 7月13日，6次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC17%E6%AC%A1-%E2%80%94-7-1%EF%BC%88%E4%B8%89%EF%BC%89%E7%9B%B8%E6%9C%BA%E6%A8%A1%E5%9E%8B%E7%B2%BE%E8%AE%B2"><span class="toc-number">1.5.1.</span> <span class="toc-text">第17次 — 7&#x2F;1（三）相机模型精讲</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC18%E6%AC%A1-%E2%80%94-7-3%EF%BC%88%E4%BA%94%EF%BC%89%E4%BD%93%E7%A7%AF%E6%B8%B2%E6%9F%93"><span class="toc-number">1.5.2.</span> <span class="toc-text">第18次 — 7&#x2F;3（五）体积渲染</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC19%E6%AC%A1-%E2%80%94-7-5%EF%BC%88%E6%97%A5%EF%BC%89Alpha%E5%90%88%E6%88%90"><span class="toc-number">1.5.3.</span> <span class="toc-text">第19次 — 7&#x2F;5（日）Alpha合成</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC20%E6%AC%A1-%E2%80%94-7-7%EF%BC%88%E4%BA%8C%EF%BC%89%E9%AB%98%E6%96%AF%E6%8A%95%E5%BD%B1%E5%AE%9E%E6%88%98"><span class="toc-number">1.5.4.</span> <span class="toc-text">第20次 — 7&#x2F;7（二）高斯投影实战</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC21%E6%AC%A1-%E2%80%94-7-9%EF%BC%88%E5%9B%9B%EF%BC%89Tile-based-%E6%B8%B2%E6%9F%93-SfM"><span class="toc-number">1.5.5.</span> <span class="toc-text">第21次 — 7&#x2F;9（四）Tile-based 渲染 + SfM</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC22%E6%AC%A1-%E2%80%94-7-11%EF%BC%88%E5%85%AD%EF%BC%89%E7%AC%AC7-8%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.5.6.</span> <span class="toc-text">第22次 — 7&#x2F;11（六）第7-8周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E5%9B%9B%EF%BC%9A%E5%85%A8%E5%B1%80%E4%B8%B2%E8%AE%B2-%E9%AA%8C%E6%94%B6%EF%BC%887%E6%9C%8813%E6%97%A5-7%E6%9C%8820%E6%97%A5%EF%BC%8C4%E6%AC%A1%EF%BC%89"><span class="toc-number">1.6.</span> <span class="toc-text">阶段四：全局串讲+验收（7月13日 ~ 7月20日，4次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC23%E6%AC%A1-%E2%80%94-7-13%EF%BC%88%E4%B8%80%EF%BC%89%E7%AC%AC2-4%E5%91%A8%E8%B7%A8%E6%A8%A1%E5%9D%97%E9%93%BE%E8%B7%AF"><span class="toc-number">1.6.1.</span> <span class="toc-text">第23次 — 7&#x2F;13（一）第2-4周跨模块链路</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC24%E6%AC%A1-%E2%80%94-7-15%EF%BC%88%E4%B8%89%EF%BC%893DGS-%E8%AE%BA%E6%96%87%E5%AF%B9%E7%85%A7%E9%98%85%E8%AF%BB"><span class="toc-number">1.6.2.</span> <span class="toc-text">第24次 — 7&#x2F;15（三）3DGS 论文对照阅读</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC25%E6%AC%A1-%E2%80%94-7-17%EF%BC%88%E4%BA%94%EF%BC%89%E6%9F%A5%E6%BC%8F%E8%A1%A5%E7%BC%BA"><span class="toc-number">1.6.3.</span> <span class="toc-text">第25次 — 7&#x2F;17（五）查漏补缺</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC26%E6%AC%A1-%E2%80%94-7-20%EF%BC%88%E4%B8%80%EF%BC%89%E6%9C%80%E7%BB%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.6.4.</span> <span class="toc-text">第26次 — 7&#x2F;20（一）最终验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AF%8F%E6%97%A5%E5%AD%A6%E4%B9%A0-SOP%EF%BC%88%E6%A0%87%E5%87%86%E6%B5%81%E7%A8%8B%EF%BC%89"><span class="toc-number">1.7.</span> <span class="toc-text">每日学习 SOP（标准流程）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#numpy-%E9%80%9F%E6%9F%A5%E5%8D%A1"><span class="toc-number">1.8.</span> <span class="toc-text">numpy 速查卡</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%A6%E4%B9%A0%E8%8A%82%E5%A5%8F%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.9.</span> <span class="toc-text">学习节奏建议</span></a></li></ol></li></ol>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  
+<header class="site-header is-solid" id="site-header">
+  <div class="site-header__inner container">
+    <a class="brand" href="/">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.25"/>
+        <ellipse cx="16" cy="16" rx="13" ry="4.6" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".72"/>
+        <circle cx="22.4" cy="9.1" r="2" fill="#f2b878"/>
+      </svg>
+      <span class="brand__word">GodY</span>
+      <span class="brand__rule" aria-hidden="true"></span>
+      <span class="brand__sub">光影手记</span>
+    </a>
+
+    <nav class="primary-nav" aria-label="主导航">
+      
+        <a class="nav__link" href="/">首页</a>
+      
+        <a class="nav__link" href="/categories/">分类</a>
+      
+        <a class="nav__link" href="/archives/">归档</a>
+      
+        <a class="nav__link" href="/graph/">图谱</a>
+      
+        <a class="nav__link" href="/about/">关于</a>
+      
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-btn icon-btn--search" href="/search/" aria-label="搜索手记">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.25"/><path d="m15.7 15.7 4.3 4.3"/>
+        </svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="打开菜单" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="menu-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
+  <div class="mobile-menu__inner container">
+    <p class="mobile-menu__eyebrow">INDEX <span>/</span> 目录</p>
+    <nav class="mobile-menu__nav" aria-label="移动端导航">
+      
+        <a class="mobile-menu__link" href="/">
+          <span class="mobile-menu__no">01</span>
+          <span class="mobile-menu__label">首页</span>
+          <span class="mobile-menu__arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      
+        <a class="mobile-menu__link" href="/categories/">
+          <span class="mobile-menu__no">02</span>
+          <span class="mobile-menu__label">分类</span>
+          <span class="mobile-menu__arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      
+        <a class="mobile-menu__link" href="/archives/">
+          <span class="mobile-menu__no">03</span>
+          <span class="mobile-menu__label">归档</span>
+          <span class="mobile-menu__arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      
+        <a class="mobile-menu__link" href="/graph/">
+          <span class="mobile-menu__no">04</span>
+          <span class="mobile-menu__label">图谱</span>
+          <span class="mobile-menu__arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      
+        <a class="mobile-menu__link" href="/about/">
+          <span class="mobile-menu__no">05</span>
+          <span class="mobile-menu__label">关于</span>
+          <span class="mobile-menu__arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      
+      <a class="mobile-menu__link" href="/search/">
+        <span class="mobile-menu__no">06</span>
+        <span class="mobile-menu__label">搜索</span>
+        <span class="mobile-menu__arrow" aria-hidden="true">&#8599;</span>
+      </a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>祝你生活愉快~</p>
+      <div class="mobile-menu__social">
+        
+          <a href="https://github.com/GodY-G" target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;>GitHub <span aria-hidden="true">&#8599;</span></a>
+        
+          <a href="mailto:deyuan.gao@outlook.com">Email <span aria-hidden="true">&#8599;</span></a>
+        
       </div>
-    
-  </span>
+    </div>
+  </div>
 </div>
 
+
+  <main id="main-content" tabindex="-1">
     
-    <div class="content index py4 ">
-        
-        <div class="post-back"><a href="/">&#8592;</a></div>
+<article class="post-detail tone--azure">
+  <header class="post-hero">
+    <div class="page-hero__aurora" aria-hidden="true"></div>
+    <div class="page-hero__stars" aria-hidden="true"></div>
+    <div class="post-hero__orb" aria-hidden="true"><i></i><i></i></div>
+    <div class="post-hero__inner container">
+      <nav class="post-hero__crumbs" aria-label="面包屑导航">
+        <a href="/">首页</a><i aria-hidden="true">/</i>
+        <a href="/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/">计算机图形学</a><i aria-hidden="true">/</i>
+        <span>手记</span>
+      </nav>
 
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
-    
-    <h1 class="posttitle p-name" itemprop="name headline">
-        [3DGS]3DGS_学习计划
-    </h1>
+      <div class="post-hero__meta">
+        <span class="category-chip category-chip--hero">计算机图形学</span>
+        <time datetime="2026-06-03T03:26:13.000Z">2026.06.03</time>
+        <span>约 21 分钟</span>
+      </div>
 
+      <h1 class="post-hero__title">[3DGS]3DGS_学习计划</h1>
 
-
+      <div class="post-hero__foot">
+        <span class="post-hero__author"><span class="post-hero__avatar" aria-hidden="true">G</span>GodY-G</span>
+        <span class="post-hero__tags">#3DGS</span>
+      </div>
+    </div>
   </header>
-  
 
-  <div class="content e-content" itemprop="articleBody">
-    <h1>3DGS 基础阶段 · 详细学习计划</h1>
+  <div class="paper-shell paper-shell--post">
+    <div class="paper-body">
+      <div class="post-layout container">
+        <aside class="reading-rail" aria-label="阅读辅助">
+          <a class="post-back" href="/"><span aria-hidden="true">&#8592;</span><span>返回手记</span></a>
+          <div class="toc-block" data-toc-block hidden>
+            <p class="toc-label">ON THIS PAGE</p>
+            <nav class="toc-nav" data-toc aria-label="文章目录"></nav>
+          </div>
+        </aside>
+
+        <div class="post-main">
+          <a class="post-back post-back--mobile" href="/"><span aria-hidden="true">&#8592;</span><span>返回手记</span></a>
+          <div class="post-content" id="post-content" data-post-content>
+            <h1>3DGS 基础阶段 · 详细学习计划</h1>
 <blockquote>
 <p>制订日期：2026-05-29 | 计划周期：5月30日 ~ 7月20日（约 52 天 / 26 次学习）<br>
 节奏：两天一次 | 每次 2~3 小时</p>
@@ -1397,182 +1266,106 @@
 <li><strong>代码跑不通</strong>：先确认 conda 环境已激活（<code>conda activate 3dgs-study</code>），确认 numpy/matplotlib 已安装</li>
 </ul>
 
-  </div>
-  <footer class="post-footer">
-    <div class="post-meta-bottom">
-      <span class="post-author">GodY-G</span>
-      
-    <div class="postdate">
-      
-        <time datetime="2026-06-03T03:26:13.000Z" class="dt-published" itemprop="datePublished">2026-06-03</time>
-        
-      
-    </div>
+          </div>
 
+          <footer class="post-end">
+            <div class="post-end__top">
+              <div>
+                <p class="eyebrow eyebrow--ink eyebrow--small">END OF NOTE</p>
+                <p class="post-end__thanks">感谢读到这里。</p>
+              </div>
+              
+              <div class="post-end__tags" aria-label="文章标签">
+                <a href="/tags/3DGS/"># 3DGS</a>
+              </div>
+              
+            </div>
 
-    </div>
-    <div class="post-tags-bottom">
-      
-    <div class="article-category">
-        <i class="fa-solid fa-archive"></i>
-        <a class="category-link" href="/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/">计算机图形学</a>
-    </div>
-
-
-      
-    <div class="article-tag">
-        <i class="fa-solid fa-tag"></i>
-        <a class="p-category" href="/tags/3DGS/" rel="tag">3DGS</a>
-    </div>
-
-
-    </div>
-  </footer>
-</article>
-
-
-
-        
-          <div id="footer-post-container">
-  <div id="footer-post">
-
-    <div id="nav-footer" style="display: none">
-      <ul>
-        
-          <li><a href="/">Home</a></li>
-        
-          <li><a href="/categories/">Categories</a></li>
-        
-          <li><a href="/archives/">Archives</a></li>
-        
-          <li><a href="/search/">Search</a></li>
-        
-          <li><a href="/graph/">Graph</a></li>
-        
-          <li><a href="/about/">About</a></li>
-        
-      </ul>
-    </div>
-
-    
-    
-      <div id="toc-footer" style="display: none">
-        <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">3DGS 基础阶段 · 详细学习计划</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%A8%E6%99%AF%E5%9C%B0%E5%9B%BE"><span class="toc-number">1.1.</span> <span class="toc-text">全景地图</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E9%9B%B6%EF%BC%9Anumpy%E9%80%9F%E6%88%90-%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%8D%E4%B9%A0%EF%BC%885%E6%9C%8830%E6%97%A5-6%E6%9C%885%E6%97%A5%EF%BC%8C4%E6%AC%A1%EF%BC%89"><span class="toc-number">1.2.</span> <span class="toc-text">阶段零：numpy速成+线性代数复习（5月30日 ~ 6月5日，4次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC1%E6%AC%A1-%E2%80%94-5-30%EF%BC%88%E4%BA%94%EF%BC%89numpy%E5%9F%BA%E7%A1%80-%E5%90%91%E9%87%8F%E7%9F%A9%E9%98%B5%E5%9B%9E%E9%A1%BE"><span class="toc-number">1.2.1.</span> <span class="toc-text">第1次 — 5&#x2F;30（五）numpy基础 + 向量矩阵回顾</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC2%E6%AC%A1-%E2%80%94-6-1%EF%BC%88%E4%B8%80%EF%BC%89%E5%9D%90%E6%A0%87%E5%8F%98%E6%8D%A2-%E7%89%B9%E5%BE%81%E5%80%BC"><span class="toc-number">1.2.2.</span> <span class="toc-text">第2次 — 6&#x2F;1（一）坐标变换 + 特征值</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC3%E6%AC%A1-%E2%80%94-6-3%EF%BC%88%E4%B8%89%EF%BC%89%E5%8D%8F%E6%96%B9%E5%B7%AE%E7%9F%A9%E9%98%B5-%E5%9B%9B%E5%85%83%E6%95%B0"><span class="toc-number">1.2.3.</span> <span class="toc-text">第3次 — 6&#x2F;3（三）协方差矩阵 + 四元数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC4%E6%AC%A1-%E2%80%94-6-5%EF%BC%88%E4%BA%94%EF%BC%89%E7%AC%AC1-2%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.2.4.</span> <span class="toc-text">第4次 — 6&#x2F;5（五）第1-2周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E4%B8%80%EF%BC%9A%E5%BE%AE%E7%A7%AF%E5%88%86%E4%B8%8E%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%EF%BC%886%E6%9C%887%E6%97%A5-6%E6%9C%8819%E6%97%A5%EF%BC%8C6%E6%AC%A1%EF%BC%89"><span class="toc-number">1.3.</span> <span class="toc-text">阶段一：微积分与优化理论（6月7日 ~ 6月19日，6次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC5%E6%AC%A1-%E2%80%94-6-7%EF%BC%88%E6%97%A5%EF%BC%89%E5%81%8F%E5%AF%BC%E6%95%B0%E4%B8%8E%E6%A2%AF%E5%BA%A6"><span class="toc-number">1.3.1.</span> <span class="toc-text">第5次 — 6&#x2F;7（日）偏导数与梯度</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC6%E6%AC%A1-%E2%80%94-6-9%EF%BC%88%E4%BA%8C%EF%BC%89%E9%93%BE%E5%BC%8F%E6%B3%95%E5%88%99%E4%B8%8E%E8%AE%A1%E7%AE%97%E5%9B%BE"><span class="toc-number">1.3.2.</span> <span class="toc-text">第6次 — 6&#x2F;9（二）链式法则与计算图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC7%E6%AC%A1-%E2%80%94-6-11%EF%BC%88%E5%9B%9B%EF%BC%89%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%E5%AE%8C%E6%95%B4%E6%8E%A8%E5%AF%BC"><span class="toc-number">1.3.3.</span> <span class="toc-text">第7次 — 6&#x2F;11（四）梯度下降完整推导</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC8%E6%AC%A1-%E2%80%94-6-13%EF%BC%88%E5%85%AD%EF%BC%89Adam%E4%BC%98%E5%8C%96%E5%99%A8%E5%AE%8C%E6%95%B4%E6%8E%A8%E5%AF%BC"><span class="toc-number">1.3.4.</span> <span class="toc-text">第8次 — 6&#x2F;13（六）Adam优化器完整推导</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC9%E6%AC%A1-%E2%80%94-6-15%EF%BC%88%E4%B8%80%EF%BC%89%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0%E6%B7%B1%E5%85%A5"><span class="toc-number">1.3.5.</span> <span class="toc-text">第9次 — 6&#x2F;15（一）损失函数深入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC10%E6%AC%A1-%E2%80%94-6-17%EF%BC%88%E4%B8%89%EF%BC%89%E7%AC%AC3-4%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.3.6.</span> <span class="toc-text">第10次 — 6&#x2F;17（三）第3-4周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E4%BA%8C%EF%BC%9A%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E4%B8%8E%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83%EF%BC%886%E6%9C%8819%E6%97%A5-7%E6%9C%881%E6%97%A5%EF%BC%8C6%E6%AC%A1%EF%BC%89"><span class="toc-number">1.4.</span> <span class="toc-text">阶段二：概率统计与高斯分布（6月19日 ~ 7月1日，6次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC11%E6%AC%A1-%E2%80%94-6-19%EF%BC%88%E4%BA%94%EF%BC%89%E6%A6%82%E7%8E%87%E5%9F%BA%E7%A1%80"><span class="toc-number">1.4.1.</span> <span class="toc-text">第11次 — 6&#x2F;19（五）概率基础</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC12%E6%AC%A1-%E2%80%94-6-21%EF%BC%88%E6%97%A5%EF%BC%89%E4%B8%80%E7%BB%B4%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83"><span class="toc-number">1.4.2.</span> <span class="toc-text">第12次 — 6&#x2F;21（日）一维高斯分布</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC13%E6%AC%A1-%E2%80%94-6-23%EF%BC%88%E4%BA%8C%EF%BC%89%E5%A4%9A%E7%BB%B4%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83"><span class="toc-number">1.4.3.</span> <span class="toc-text">第13次 — 6&#x2F;23（二）多维高斯分布</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC14%E6%AC%A1-%E2%80%94-6-25%EF%BC%88%E5%9B%9B%EF%BC%893D%E9%AB%98%E6%96%AF%E6%8A%95%E5%BD%B1%E5%88%B02D"><span class="toc-number">1.4.4.</span> <span class="toc-text">第14次 — 6&#x2F;25（四）3D高斯投影到2D</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC15%E6%AC%A1-%E2%80%94-6-27%EF%BC%88%E5%85%AD%EF%BC%89%E7%90%83%E8%B0%90%E5%87%BD%E6%95%B0-MLE"><span class="toc-number">1.4.5.</span> <span class="toc-text">第15次 — 6&#x2F;27（六）球谐函数 + MLE</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC16%E6%AC%A1-%E2%80%94-6-29%EF%BC%88%E4%B8%80%EF%BC%89%E7%AC%AC5-6%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.4.6.</span> <span class="toc-text">第16次 — 6&#x2F;29（一）第5-6周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E4%B8%89%EF%BC%9A%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E5%9F%BA%E7%A1%80%EF%BC%887%E6%9C%881%E6%97%A5-7%E6%9C%8813%E6%97%A5%EF%BC%8C6%E6%AC%A1%EF%BC%89"><span class="toc-number">1.5.</span> <span class="toc-text">阶段三：计算机图形学基础（7月1日 ~ 7月13日，6次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC17%E6%AC%A1-%E2%80%94-7-1%EF%BC%88%E4%B8%89%EF%BC%89%E7%9B%B8%E6%9C%BA%E6%A8%A1%E5%9E%8B%E7%B2%BE%E8%AE%B2"><span class="toc-number">1.5.1.</span> <span class="toc-text">第17次 — 7&#x2F;1（三）相机模型精讲</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC18%E6%AC%A1-%E2%80%94-7-3%EF%BC%88%E4%BA%94%EF%BC%89%E4%BD%93%E7%A7%AF%E6%B8%B2%E6%9F%93"><span class="toc-number">1.5.2.</span> <span class="toc-text">第18次 — 7&#x2F;3（五）体积渲染</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC19%E6%AC%A1-%E2%80%94-7-5%EF%BC%88%E6%97%A5%EF%BC%89Alpha%E5%90%88%E6%88%90"><span class="toc-number">1.5.3.</span> <span class="toc-text">第19次 — 7&#x2F;5（日）Alpha合成</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC20%E6%AC%A1-%E2%80%94-7-7%EF%BC%88%E4%BA%8C%EF%BC%89%E9%AB%98%E6%96%AF%E6%8A%95%E5%BD%B1%E5%AE%9E%E6%88%98"><span class="toc-number">1.5.4.</span> <span class="toc-text">第20次 — 7&#x2F;7（二）高斯投影实战</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC21%E6%AC%A1-%E2%80%94-7-9%EF%BC%88%E5%9B%9B%EF%BC%89Tile-based-%E6%B8%B2%E6%9F%93-SfM"><span class="toc-number">1.5.5.</span> <span class="toc-text">第21次 — 7&#x2F;9（四）Tile-based 渲染 + SfM</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC22%E6%AC%A1-%E2%80%94-7-11%EF%BC%88%E5%85%AD%EF%BC%89%E7%AC%AC7-8%E5%91%A8%E7%BB%BC%E5%90%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.5.6.</span> <span class="toc-text">第22次 — 7&#x2F;11（六）第7-8周综合验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%98%B6%E6%AE%B5%E5%9B%9B%EF%BC%9A%E5%85%A8%E5%B1%80%E4%B8%B2%E8%AE%B2-%E9%AA%8C%E6%94%B6%EF%BC%887%E6%9C%8813%E6%97%A5-7%E6%9C%8820%E6%97%A5%EF%BC%8C4%E6%AC%A1%EF%BC%89"><span class="toc-number">1.6.</span> <span class="toc-text">阶段四：全局串讲+验收（7月13日 ~ 7月20日，4次）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC23%E6%AC%A1-%E2%80%94-7-13%EF%BC%88%E4%B8%80%EF%BC%89%E7%AC%AC2-4%E5%91%A8%E8%B7%A8%E6%A8%A1%E5%9D%97%E9%93%BE%E8%B7%AF"><span class="toc-number">1.6.1.</span> <span class="toc-text">第23次 — 7&#x2F;13（一）第2-4周跨模块链路</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC24%E6%AC%A1-%E2%80%94-7-15%EF%BC%88%E4%B8%89%EF%BC%893DGS-%E8%AE%BA%E6%96%87%E5%AF%B9%E7%85%A7%E9%98%85%E8%AF%BB"><span class="toc-number">1.6.2.</span> <span class="toc-text">第24次 — 7&#x2F;15（三）3DGS 论文对照阅读</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC25%E6%AC%A1-%E2%80%94-7-17%EF%BC%88%E4%BA%94%EF%BC%89%E6%9F%A5%E6%BC%8F%E8%A1%A5%E7%BC%BA"><span class="toc-number">1.6.3.</span> <span class="toc-text">第25次 — 7&#x2F;17（五）查漏补缺</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC26%E6%AC%A1-%E2%80%94-7-20%EF%BC%88%E4%B8%80%EF%BC%89%E6%9C%80%E7%BB%88%E9%AA%8C%E6%94%B6"><span class="toc-number">1.6.4.</span> <span class="toc-text">第26次 — 7&#x2F;20（一）最终验收</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AF%8F%E6%97%A5%E5%AD%A6%E4%B9%A0-SOP%EF%BC%88%E6%A0%87%E5%87%86%E6%B5%81%E7%A8%8B%EF%BC%89"><span class="toc-number">1.7.</span> <span class="toc-text">每日学习 SOP（标准流程）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#numpy-%E9%80%9F%E6%9F%A5%E5%8D%A1"><span class="toc-number">1.8.</span> <span class="toc-text">numpy 速查卡</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%A6%E4%B9%A0%E8%8A%82%E5%A5%8F%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.9.</span> <span class="toc-text">学习节奏建议</span></a></li></ol></li></ol>
+            
+            <nav class="post-nav post-nav--single" aria-label="相邻文章">
+              
+              <a class="post-nav__item post-nav__item--prev" href="/2026/06/03/%E5%8D%9A%E5%AE%A2%E7%BB%B4%E6%8A%A4%E6%8C%87%E5%8D%97/" rel="prev">
+                <span class="post-nav__label"><span aria-hidden="true">&#8592;</span> 上一篇</span>
+                <span class="post-nav__title">[本博客]博客维护指南</span>
+              </a>
+              
+              
+            </nav>
+            
+          </footer>
+        </div>
       </div>
-    
-
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&text=[3DGS]3DGS_学习计划"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&is_video=false&description=[3DGS]3DGS_学习计划"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=[3DGS]3DGS_学习计划&body=Check out this article: https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&title=[3DGS]3DGS_学习计划"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&name=[3DGS]3DGS_学习计划&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://gody-g.github.io/2026/06/03/3DGS-%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/&t=[3DGS]3DGS_学习计划"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
-</ul>
-
     </div>
 
-    <div id="actions-footer">
-        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> 菜单</a>
-        
-          <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> 目录</a>
-        
-        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> 分享</a>
-        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> 返回顶部</a>
+    
+<footer class="site-footer" id="site-footer">
+  <div class="site-footer__inner container">
+    <div class="site-footer__hero">
+      <div>
+        <p class="eyebrow eyebrow--footer">END OF THE ROLL</p>
+        <p class="site-footer__title">下一次渲染见<span>。</span></p>
+      </div>
+      <a class="site-footer__top" href="#top" data-no-transition>
+        <span class="site-footer__top-icon" aria-hidden="true">&#8593;</span>
+        <span>回到顶部</span>
+      </a>
     </div>
 
-  </div>
-</div>
-
+    <div class="site-footer__bottom">
+      <p class="site-footer__copy">&copy; 2026 GodY-G <span>·</span> Built with Hexo</p>
+      <nav class="site-footer__nav" aria-label="页脚导航">
         
-        <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
-    
-    
-    2026
-    GodY-G
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/categories/">Categories</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Archives</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     --><!--
-       --><li><a href="/graph/">Graph</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     -->
-      </ul>
-    </nav>
+          <a href="/">首页</a>
+        
+          <a href="/categories/">分类</a>
+        
+          <a href="/archives/">归档</a>
+        
+          <a href="/graph/">图谱</a>
+        
+          <a href="/about/">关于</a>
+        
+        <a href="/search/">搜索</a>
+      </nav>
+      <div class="site-footer__social">
+        
+          <a href="https://github.com/GodY-G" target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;>
+            <span class="site-footer__social-short">GH</span>
+            <span>GitHub</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        
+          <a href="mailto:deyuan.gao@outlook.com">
+            <span class="site-footer__social-short">MAIL</span>
+            <span>Email</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        
+      </div>
+    </div>
   </div>
 </footer>
 
-    </div>
-    <!-- styles -->
+  </div>
+</article>
 
+  </main>
 
-
-  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
-
-
-    <!-- jquery -->
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
-
-
-
-
-<!-- clipboard -->
+  <button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
 
   
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js" crossorigin="anonymous"></script>
+  <dialog class="lightbox" id="lightbox" aria-label="图片预览">
+    <button class="lightbox__close" type="button" aria-label="关闭预览">&#215;</button>
+    <img class="lightbox__img" alt="">
+    <p class="lightbox__caption"></p>
+  </dialog>
   
-  <script type="text/javascript">
-  $(function() {
-    // copy-btn HTML
-    var btn = "<span class=\"btn-copy tooltipped tooltipped-sw\" aria-label=\"复制到粘贴板！\">";
-    btn += '<i class="fa-regular fa-clone"></i>';
-    btn += '</span>';
-    // mount it!
-    $(".highlight table").before(btn);
-    var clip = new ClipboardJS('.btn-copy', {
-      text: function(trigger) {
-        return Array.from(trigger.nextElementSibling.querySelectorAll('.code')).reduce((str,it)=>str+it.innerText+'\n','')
-      }
-    });
-    clip.on('success', function(e) {
-      e.trigger.setAttribute('aria-label', "复制成功！");
-      e.clearSelection();
-    })
-  })
-  </script>
 
-
-<script src="/js/main.js"></script>
-
-
-<!-- search -->
-
-<!-- Baidu Analytics -->
-
-<!-- Cloudflare Analytics -->
-
-<!-- Disqus Comments -->
-
-<!-- utterances Comments -->
-
+  <script src="/js/main.js?v=1.0.0" defer></script>
+  
+  
+  
 </body>
 </html>
